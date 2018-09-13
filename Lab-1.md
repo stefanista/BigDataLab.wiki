@@ -42,5 +42,4 @@ The reducer finds like keys and then compares in those keys whether or not two v
 
 ### The input and the output of the program.
 
-
-![](https://github.com/stefanista/BigDataLab/blob/master/Captures/Lab1Pt.1/Lab1Cap.PNG?raw=true)
+<img src="https://github.com/stefanista/BigDataLab/blob/master/Captures/Lab1Pt.1/Lab1Cap.PNG?raw=true" alt="output" width="1280" height="400">
