@@ -17,12 +17,17 @@ I run the breadth first search algorithm over the graph by calling bfs. I have t
 ### Page Rank
 I run the page rank algorithm over the graph by calling pageRank on it. The probabilities for the nodes are set as 0.15.
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/pageRank.JPG)
+
 From the vertices, the page rank is selected.
+
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/pageRankOutput1.JPG)
+
 From the edges, the weight is selected.
+
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/pageRankOutput2.JPG)
 
 ### Triangle Count
+
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/triangleCount.JPG)
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/triangleCountOutput.JPG)
 
