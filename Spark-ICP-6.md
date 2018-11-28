@@ -27,10 +27,11 @@ From the edges, the weight is selected.
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/pageRankOutput2.JPG)
 
 ### Triangle Count
-
+I run the triangle count algorithm over the graph by calling triangleCount on the graph. The count representing the sub-graphs is then displayed.
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/triangleCount.JPG)
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/triangleCountOutput.JPG)
 
 ### Save Graph
+You cannot save a graph directly. Instead you save the dataframes that comprise the graph. So, you save the vertices dataframe and the edges dataframe as their separate parquet files. Then later, you just need to load these two dataframes from their parquet files and use them to recreate the graph.
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/saveGraph.JPG)
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/saveGraphOutput.JPG)
