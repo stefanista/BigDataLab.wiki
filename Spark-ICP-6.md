@@ -18,6 +18,7 @@ ________________________________________________________________________________
 
 ### Triangle Count
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/triangleCount.JPG)
+![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/triangleCountOutput.JPG)
 
 ### Save Graph
 ![](https://github.com/stefanista/BigDataLab/blob/master/SparkICP6/Screenshots/saveGraph.JPG)
