@@ -50,7 +50,7 @@ The output:
 ![](https://github.com/stefanista/BigDataLab/blob/master/Lab4/screenshots/k.png)
 
 
-
+Resources:
 
 https://www.toptal.com/apache/apache-spark-streaming-twitter
 
